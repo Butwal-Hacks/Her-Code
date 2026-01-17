@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="./img/fevicon.webp">
+    <title>PetCare-Your trusted partner in pet care</title>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-left">
+            <h1>Welcome Back!</h1>
+            <p>Login to access your pet care dashboard</p>
+            <img src="./img/happy pets.png" alt="Happy Pets" class="auth-image">
+        </div>
+        
+        <div class="auth-right">
+            <div class="auth-form-container">
+                <a href="home.html" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+                
+                <h2>Login</h2>
+                
+                <form class="auth-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+                    
+                    <button type="submit" class="auth-button" ><a href="index.html">
+                        Login </a><i class="fas fa-arrow-right"></i>
+                    </button>
+                    
+                    <p class="switch-auth">
+                        Don't have an account? <a href="signup.html">Sign Up</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="./js/auth.js"></script>
+</body>
+</html>

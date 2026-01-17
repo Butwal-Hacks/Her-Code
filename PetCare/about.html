@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/home.css">
+    <link rel="stylesheet" href="./css/about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>About Us - PetCare</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="./img/logo2.png" alt="PetCare Logo" class="logo-image">
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              
+            </ul>
+        </div>
+        <div class="buttons" id="navButtons">
+       
+            <a href="index.html" class="signup-button" id="profileBtn" style="display: flex;">My Account</a>
+        </div>
+        <div class="menu-icon">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <h1>About PetCare</h1>
+        <p>Caring for Pets, One Paw at a Time 🐾</p>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-container">
+            
+            <!-- Our Story -->
+            <div class="story-section">
+                <h2>Our Story</h2>
+                <p>
+                    PetCare was founded with a simple mission: to make quality pet care accessible to everyone. 
+                    We understand that pets are family, and they deserve the best care possible.
+                </p>
+                <p>
+                    What started as a small grooming service has grown into a comprehensive pet care platform, 
+                    offering everything from grooming and walking to AI-powered health advice.
+                </p>
+            </div>
+
+            <!-- Our Values -->
+            <div class="values-section">
+                <h2>Our Values</h2>
+                <div class="values-grid">
+                    <div class="value-item">
+                        <i class="fas fa-heart"></i>
+                        <h3>Compassion</h3>
+                        <p>We treat every pet with love and care as if they were our own</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-star"></i>
+                        <h3>Excellence</h3>
+                        <p>We strive for the highest standards in everything we do</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Trust</h3>
+                        <p>We build lasting relationships through reliability and honesty</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <h3>Innovation</h3>
+                        <p>We embrace technology to improve pet care services</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="./js/auth.js"></script>
+    <script src="./js/home.js"></script>
+    <script>
+        // Update navigation based on login status
+        const currentUser = getCurrentUser();
+        if (currentUser) {
+            document.getElementById('signupBtn').style.display = 'none';
+            document.getElementById('profileBtn').style.display = 'block';
+            const loginLink = document.getElementById('loginNavLink');
+            if (loginLink) {
+                const firstName = currentUser.name.split(' ')[0];
+                loginLink.textContent = firstName;
+                loginLink.href = 'dashboard.html';
+            }
+        }
+    </script>
+</body>
+</html>

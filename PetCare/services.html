@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/home.css">
+    <link rel="stylesheet" href="./css/services.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="./img/fevicon.webp">
+    <title>Our Services - PetCare</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="./img/logo2.png" alt="PetCare Logo" class="logo-image">
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+               
+            </ul>
+        </div>
+        <div class="buttons" id="navButtons">
+            <a href="signup.html" class="signup-button" id="signupBtn">Sign Up</a>
+            <a href="index.html" class="signup-button" id="profileBtn" style="display: none;">My Account</a>
+        </div>
+        <div class="menu-icon">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="services-hero">
+        <div class="hero-content">
+            <h1>Our Premium Pet Care Services</h1>
+            <p>Professional care for your beloved pets with experienced staff and modern facilities</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="services-container">
+            
+            <!-- Service 1: Grooming -->
+            <div class="service-card">
+                <div class="service-image">
+                    <i class="fas fa-cut"></i>
+                </div>
+                <div class="service-content">
+                    <h2>Pet Grooming</h2>
+                    <p class="service-description">
+                        Keep your pet looking and feeling their best with our professional grooming services. 
+                        From basic baths to full spa treatments, we've got you covered.
+                    </p>
+                    
+                    <div class="service-features">
+                        <h3><i class="fas fa-check-circle"></i> What's Included:</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Bath & Shampoo</li>
+                            <li><i class="fas fa-check"></i> Hair Cut & Styling</li>
+                            <li><i class="fas fa-check"></i> Nail Trimming</li>
+                            <li><i class="fas fa-check"></i> Ear Cleaning</li>
+                            <li><i class="fas fa-check"></i> Teeth Brushing</li>
+                            <li><i class="fas fa-check"></i> Flea & Tick Treatment</li>
+                        </ul>
+                    </div>
+
+                    <button class="book-btn" onclick="bookService('Pet Grooming')">
+                        <i class="fas fa-calendar-plus"></i> Book Grooming
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 2: Dog Walking -->
+            <div class="service-card">
+                <div class="service-image">
+                    <i class="fas fa-dog"></i>
+                </div>
+                <div class="service-content">
+                    <h2>Dog Walking</h2>
+                    <p class="service-description">
+                        Professional dog walking services to keep your furry friend active and healthy. 
+                        Our experienced walkers ensure safe and enjoyable outdoor adventures.
+                    </p>
+                    
+                    <div class="service-features">
+                        <h3><i class="fas fa-check-circle"></i> What's Included:</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Personalized Walking Route</li>
+                            <li><i class="fas fa-check"></i> Exercise & Playtime</li>
+                            <li><i class="fas fa-check"></i> Fresh Water Provided</li>
+                            <li><i class="fas fa-check"></i> GPS Tracking Updates</li>
+                            <li><i class="fas fa-check"></i> Photo Updates</li>
+                            <li><i class="fas fa-check"></i> Waste Cleanup</li>
+                        </ul>
+                    </div>
+
+                    <button class="book-btn" onclick="bookService('Dog Walking')">
+                        <i class="fas fa-calendar-plus"></i> Book Dog Walking
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 3: Pet Home Visit -->
+            <div class="service-card">
+                <div class="service-image">
+                    <i class="fas fa-home"></i>
+                </div>
+                <div class="service-content">
+                    <h2>Pet Home Visit</h2>
+                    <p class="service-description">
+                        Can't be home? No problem! Our professional pet sitters will visit your home 
+                        to care for your pets, ensuring they're happy, fed, and comfortable.
+                    </p>
+                    
+                    <div class="service-features">
+                        <h3><i class="fas fa-check-circle"></i> What's Included:</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Feeding & Fresh Water</li>
+                            <li><i class="fas fa-check"></i> Playtime & Attention</li>
+                            <li><i class="fas fa-check"></i> Litter Box Cleaning</li>
+                            <li><i class="fas fa-check"></i> Medication Administration</li>
+                            <li><i class="fas fa-check"></i> Plant Watering</li>
+                            <li><i class="fas fa-check"></i> Mail Collection</li>
+                        </ul>
+                    </div>
+
+                    <button class="book-btn" onclick="bookService('Pet Home Visit')">
+                        <i class="fas fa-calendar-plus"></i> Book Home Visit
+                    </button>
+                </div>
+            </div>
+
+            <!-- Additional Services -->
+            <div class="additional-services">
+                <h2><i class="fas fa-plus-circle"></i> Additional Services</h2>
+                <div class="extra-services-grid">
+                    <div class="extra-service">
+                        <i class="fas fa-stethoscope"></i>
+                        <h3>Veterinary Care</h3>
+                        <p>Regular checkups and emergency care</p>
+                    </div>
+                    <div class="extra-service">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Pet Training</h3>
+                        <p>Obedience and behavior training</p>
+                    </div>
+                    <div class="extra-service">
+                        <i class="fas fa-hotel"></i>
+                        <h3>Pet Boarding</h3>
+                        <p>Comfortable overnight stays</p>
+                    </div>
+                    <div class="extra-service">
+                        <i class="fas fa-syringe"></i>
+                        <h3>Vaccinations</h3>
+                        <p>Keep your pet protected</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why Choose Us -->
+            <div class="why-choose-us">
+                <h2>Why Choose PetCare?</h2>
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <i class="fas fa-user-md"></i>
+                        <h3>Experienced Staff</h3>
+                        <p>Certified professionals with years of experience</p>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-clock"></i>
+                        <h3>Flexible Hours</h3>
+                        <p>Available 7 days a week, early morning to late evening</p>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Fully Insured</h3>
+                        <p>Your pet's safety is our top priority</p>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-heart"></i>
+                        <h3>Personalized Care</h3>
+                        <p>Tailored services for your pet's unique needs</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeBookingModal()">&times;</span>
+            <h2><i class="fas fa-calendar-check"></i> Book Service</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="serviceName">Service</label>
+                    <input type="text" id="serviceName" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="petName">Pet Name</label>
+                    <input type="text" id="petName" placeholder="Enter your pet's name" required>
+                </div>
+                <div class="form-group">
+                    <label for="petType">Pet Type</label>
+                    <select id="petType" required>
+                        <option value="">Select pet type</option>
+                        <option value="dog">Dog</option>
+                        <option value="cat">Cat</option>
+                        <option value="bird">Bird</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="bookingDate">Preferred Date</label>
+                    <input type="date" id="bookingDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="bookingTime">Preferred Time</label>
+                    <input type="time" id="bookingTime" required>
+                </div>
+                <div class="form-group">
+                    <label for="specialNotes">Special Notes (Optional)</label>
+                    <textarea id="specialNotes" rows="3" placeholder="Any special requirements or notes..."></textarea>
+                </div>
+                <button type="submit" class="submit-booking-btn">
+                    <i class="fas fa-check"></i> Confirm Booking
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="./js/auth.js"></script>
+    <script src="./js/home.js"></script>
+    <script src="./js/services.js"></script>
+    <script>
+        // Update navigation based on login status
+        const currentUser = getCurrentUser();
+        if (currentUser) {
+            document.getElementById('signupBtn').style.display = 'none';
+            document.getElementById('profileBtn').style.display = 'block';
+            const loginLink = document.getElementById('loginNavLink');
+            if (loginLink) {
+                const firstName = currentUser.fullname.split(' ')[0];
+                loginLink.textContent = firstName;
+                loginLink.href = 'dashboard.html';
+            }
+        }
+    </script>
+</body>
+</html>

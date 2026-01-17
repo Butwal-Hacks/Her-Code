@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h2>🐾 Dashboard</h2>
+  <button onclick="logout()" class="btn">Logout</button>
+</header>
+
+<main class="container">
+
+<div class="card">
+  <h3>Add Pet Details</h3>
+  <input id="petName" placeholder="Pet Name">
+  <select id="petType">
+    <option>Dog</option>
+    <option>Cat</option>
+  </select>
+  <input id="petAge" placeholder="Age">
+  <input id="petWeight" placeholder="Weight (kg)">
+  <button onclick="savePet()">Save Pet</button>
+</div>
+
+<div class="card">
+  <h3>🤖 AI Pet Assistant</h3>
+  <textarea id="question" placeholder="Ask about diet, exercise, grooming..."></textarea>
+  <button onclick="askAI()">Ask AI</button>
+  <p class="note">⚠️ AI advice is for guidance only.</p>
+  <div id="answer"></div>
+</div>
+
+</main>
+
+<script src="js/dashboard.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@google/generative-ai/dist/index.min.js"></script>
+
+</body>
+</html>

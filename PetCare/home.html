@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/home.css">
+    <link rel="stylesheet" href="./css/chatbot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="./img/fevicon.webp">
+    <title>PetCare - Your Trusted Partner in Pet Care</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="./img/logo2.png" alt="PetCare Logo" class="logo-image">
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                
+            </ul>
+        </div>
+        <div class="buttons" id="navButtons">
+            <a href="signup.html" class="signup-button" id="signupBtn">Sign Up</a>
+            <a href="index.html" class="signup-button" id="profileBtn" style="display: none;">My Account</a>
+        </div>
+        <div class="menu-icon">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <section class="home">
+        <div class="home-content">
+            <h1>Your Trusted Partner in Pet Care</h1>
+            <p>Providing top-notch services to keep your pets happy and healthy.</p>
+            <a href="services.html" class="cta-button">
+                Explore Our Services
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+        <div class="home-image">
+            <img src="./img/happy pets.png" alt="Happy Pets">
+        </div>
+    </section>
+
+    <!-- AI Chatbot Widget -->
+    <button class="chatbot-button" onclick="toggleChatbot()" title="AI Pet Care Assistant">
+        <i class="fas fa-robot"></i>
+    </button>
+
+    <div class="chatbot-window" id="chatbotWindow">
+        <div class="chatbot-header">
+            <div class="header-left">
+                <i class="fas fa-robot"></i>
+                <div>
+                    <h3>AI Pet Assistant</h3>
+                    <span class="status">Powered by Gemini (Free)</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <button onclick="saveApiKey()" title="Set API Key">
+                    <i class="fas fa-cog"></i>
+                </button>
+                <button onclick="toggleChatbot()" title="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="chatbot-messages" id="chatMessages"></div>
+        
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Ask about pet care...">
+            <button onclick="sendChatMessage()">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="./js/auth.js"></script>
+    <script src="./js/home.js"></script>
+    <script src="./js/chatbot.js"></script>
+    <script>
+        // Update navigation based on login status
+        const currentUser = getCurrentUser();
+        if (currentUser) {
+            document.getElementById('signupBtn').style.display = 'none';
+            document.getElementById('profileBtn').style.display = 'block';
+            
+            const loginLink = document.getElementById('loginNavLink');
+            if (loginLink && currentUser.name) {
+                const firstName = currentUser.name.split(' ')[0];
+                loginLink.textContent = firstName;
+                loginLink.href = 'home.html';
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Profile - PetCare</title>
+  <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+  
+  <nav>
+        <div class="logo">
+            <img src="./img/logo2.png" alt="PetCare Logo" class="logo-image">
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                
+            </ul>
+        </div>
+        <div class="buttons" id="navButtons">
+            
+            <a href="index.html" class="signup-button" id="profileBtn" style="display: flex;">My Account</a>
+        </div>
+        <div class="menu-icon">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+
+  <!-- Main Content -->
+  <div class="container">
+    <h1 style="margin-bottom: 2rem; color: var(--primary-navy);">Pet Profile</h1>
+
+    <!-- Pet Information Card -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Pet Information</h2>
+        <button class="btn btn-primary" onclick="openEditModal()">Edit Profile</button>
+      </div>
+      
+      <div class="pet-info">
+        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=300&h=300&fit=crop" alt="Pet Avatar" class="pet-avatar" id="petAvatar">
+        
+        <div class="pet-details">
+          <h2 style="color: var(--primary-navy); margin-bottom: 1rem;" id="petName">Max</h2>
+          
+          <div class="info-row">
+            <span class="info-label">Species:</span>
+            <span id="petSpecies">Dog</span>
+          </div>
+          
+          <div class="info-row">
+            <span class="info-label">Breed:</span>
+            <span id="petBreed">Golden Retriever</span>
+          </div>
+          
+          <div class="info-row">
+            <span class="info-label">Age:</span>
+            <span id="petAge">3 years</span>
+          </div>
+          
+          <div class="info-row">
+            <span class="info-label">Weight:</span>
+            <span id="petWeight">32 kg</span>
+          </div>
+          
+          <div class="info-row">
+            <span class="info-label">Owner:</span>
+            <span id="ownerName">Sarah Johnson</span>
+          </div>
+          
+          <div class="info-row">
+            <span class="info-label">Contact:</span>
+            <span id="ownerContact">+1 (555) 123-4567</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-3">
+        <h3 style="color: var(--primary-navy); margin-bottom: 1rem;">Medical Notes</h3>
+        <p id="medicalNotes" style="color: var(--neutral-blue); line-height: 1.6;">
+          Max is up to date with all vaccinations. Has a mild allergy to chicken. Requires regular exercise and a grain-free diet. Last checkup on December 15, 2025.
+        </p>
+      </div>
+    </div>
+
+    <!-- Recent Orders -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Recent Orders</h2>
+        <a href="track-order.html" class="btn btn-secondary">View All</a>
+      </div>
+      
+      <div style="overflow-x: auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Service</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#ORD-1234</td>
+              <td>Premium Dog Food</td>
+              <td>Jan 15, 2026</td>
+              <td><span class="badge badge-warning">In Transit</span></td>
+              <td>$45.99</td>
+            </tr>
+            <tr>
+              <td>#ORD-1233</td>
+              <td>Grooming Session</td>
+              <td>Jan 10, 2026</td>
+              <td><span class="badge badge-success">Completed</span></td>
+              <td>$65.00</td>
+            </tr>
+            <tr>
+              <td>#ORD-1232</td>
+              <td>Vet Consultation</td>
+              <td>Jan 5, 2026</td>
+              <td><span class="badge badge-success">Completed</span></td>
+              <td>$120.00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Upcoming Appointments -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Upcoming Appointments</h2>
+      </div>
+      
+      <div class="grid grid-2">
+        <div style="padding: 1.5rem; background-color: var(--cream); border-radius: 8px; border-left: 4px solid var(--primary-gold);">
+          <div class="flex-between mb-2">
+            <h3 style="color: var(--primary-navy);">Vet Checkup</h3>
+            <span class="badge badge-info">Upcoming</span>
+          </div>
+          <p style="color: var(--neutral-blue); margin-bottom: 0.5rem;">📅 January 25, 2026 at 2:00 PM</p>
+          <p style="color: var(--neutral-blue); margin-bottom: 0.5rem;">📍 Pawsome Vet Clinic</p>
+          <p style="color: var(--neutral-blue);">Dr. Emily Chen</p>
+          <button class="btn btn-outline mt-2">Reschedule</button>
+        </div>
+        
+        <div style="padding: 1.5rem; background-color: var(--cream); border-radius: 8px; border-left: 4px solid var(--primary-gold);">
+          <div class="flex-between mb-2">
+            <h3 style="color: var(--primary-navy);">Grooming Session</h3>
+            <span class="badge badge-info">Upcoming</span>
+          </div>
+          <p style="color: var(--neutral-blue); margin-bottom: 0.5rem;">📅 January 30, 2026 at 10:00 AM</p>
+          <p style="color: var(--neutral-blue); margin-bottom: 0.5rem;">📍 Fluffy Paws Grooming</p>
+          <p style="color: var(--neutral-blue);">Full Grooming Package</p>
+          <button class="btn btn-outline mt-2">Reschedule</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Profile Modal -->
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeEditModal()">&times;</button>
+      <h2 style="color: var(--primary-navy); margin-bottom: 1.5rem;">Edit Pet Profile</h2>
+      
+      <form id="editForm" onsubmit="savePetProfile(event)">
+        <div class="form-group">
+          <label class="form-label">Pet Name</label>
+          <input type="text" class="form-input" id="editName" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Species</label>
+          <select class="form-select" id="editSpecies" required>
+            <option value="Dog">Dog</option>
+            <option value="Cat">Cat</option>
+            <option value="Bird">Bird</option>
+            <option value="Rabbit">Rabbit</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Breed</label>
+          <input type="text" class="form-input" id="editBreed" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Age</label>
+          <input type="text" class="form-input" id="editAge" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Weight</label>
+          <input type="text" class="form-input" id="editWeight" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Owner Name</label>
+          <input type="text" class="form-input" id="editOwner" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Contact</label>
+          <input type="text" class="form-input" id="editContact" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Medical Notes</label>
+          <textarea class="form-textarea" id="editNotes" required></textarea>
+        </div>
+        
+        <div class="flex gap-2">
+          <button type="submit" class="btn btn-primary" style="flex: 1;">Save Changes</button>
+          <button type="button" class="btn btn-secondary" onclick="closeEditModal()" style="flex: 1;">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./js/index.js"></script>
+</body>
+</html>
