@@ -9,8 +9,8 @@ app.use(bodyParser.json());
 
 const PORT = 3000;
 
-// Paste your Gemini API key here
-const API_KEY = "AIzaSyBJucNwZ1cdYBonNSh_iG6U4nEMf4puKG0";
+// Set GEMINI_API_KEY in the environment
+const API_KEY = process.env.GEMINI_API_KEY;
 
 // Endpoint for frontend
 app.post("/ask", async (req, res) => {
